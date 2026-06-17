@@ -37,7 +37,7 @@ Model Architecture
 Results
 
 - Training Accuracy: 0.8304160833358765
-- Validation Accuracy: 0.802
+- Validation Accuracy: 0.8025
 
 Project Structure
 
